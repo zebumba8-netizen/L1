@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111111"
+    android:padding="20dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ Load Shedding Detector"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pretoria Edition - Built with AI"
+            android:textColor="#AAAAAA"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+        <EditText
+            android:id="@+id/areaInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="#222222"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:hint="Type suburb e.g. Centurion, Hatfield"
+            android:padding="12dp" />
+        <Button
+            android:id="@+id/checkButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:text="CHECK MY POWER"
+            android:textColor="#000000"
+            android:backgroundTint="#00FF88" />
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#222222"
+            android:textColor="#FFFFFF"
+            android:text="Enter your suburb and tap CHECK"
+            android:padding="20dp"
+            android:layout_marginTop="20dp"
+            android:textSize="16sp" />
+        <TextView
+            android:id="@+id/checklistText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#222222"
+            android:textColor="#FFFFFF"
+            android:text="Waiting..."
+            android:padding="20dp"
+            android:layout_marginTop="15dp"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>
